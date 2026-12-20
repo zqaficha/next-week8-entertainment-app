@@ -17,7 +17,7 @@ export default function Card({ item, saved, onToggle, trending }: Props) {
       <p className="flex items-center gap-2 text-xs text-white/75">
         {item.year}
         <img
-          src={`/assets/icon-category-${item.category === "Movie" ? "movie" : "tv"}.svg`}
+          src={`/assets/icon-category–${item.category === "Movie" ? "movie" : "tv"}.svg`}
           alt=""
         />
         {item.category}
